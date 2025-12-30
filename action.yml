@@ -1,0 +1,28 @@
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
+
+name: 'File Extension Enforcer'
+description: 'Enforces allowed/disallowed file extensions.'
+author: 'Anzul Aqeel'
+inputs:
+  token:
+    description: 'GitHub Token'
+    required: true
+    default: '${{ github.token }}'
+  extensions:
+    description: 'Comma separated list of extensions (e.g. .js,.ts)'
+    required: true
+  mode:
+    description: 'blacklist or whitelist'
+    required: false
+    default: 'blacklist'
+  path_pattern:
+    description: 'Glob pattern to filter files'
+    default: '**'
+runs:
+  using: 'node16'
+  main: 'index.js'
+branding:
+  icon: 'file-text'
+  color: 'orange'
+
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
